@@ -1,4 +1,4 @@
-After the scouting session, we calculate the totals and averages for each of the game element stats. Then we prepare the data to be uploaded to the [WB-Database](https://github.com/johnpanos/wb-database).
+After the scouting session, we calculate the totals and averages for each of the game element stats. Then we prepare the data inside of a `Match` object to be uploaded to the [WB-Database](https://github.com/johnpanos/wb-database).
 
 ## Scouting-End Calculations
 
@@ -6,7 +6,7 @@ After the match ends, we calculate game element totals and average in the initia
 
 ## Match Object
 
-The `match` object is based on two separate objects which are combined together right before upload.
+The `Match` object is based on two separate objects which are combined together right before upload. One is the main part of the `Match` Object (seen below), and the other being the `MatchData` object
 
 ### Main Object
 
@@ -22,6 +22,8 @@ The `match` object is based on two separate objects which are combined together 
   "averageCargo": 0,
   "hatchCount": 0,
   "cargoCount": 0
+  // Placeholder for MatchData Object
+  "matchData": {}
 }
 ```
 
@@ -85,7 +87,7 @@ The `match` object is based on two separate objects which are combined together 
     "foul": [
       {
         "time": 98.251,
-        "reason": "Linus was literally jerking Johnny off"
+        "reason": "Kashyap was being bad"
       }
     ],
     "climb": [
