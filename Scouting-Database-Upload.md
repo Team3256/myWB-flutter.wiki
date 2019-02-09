@@ -2,9 +2,30 @@ After the scouting session, we calculate the totals and averages for each of the
 
 ## Scouting-End Calculations
 
-## MatchData Object
+After the match ends, we calculate game element totals and average in the initialization state of `breakdown_page.dart`
 
-The `matchData` object is based off of two 
+## Match Object
+
+The `match` object is based on two separate objects which are combined together right before upload.
+
+### Main Object
+
+```dart
+{
+  // General Info
+  "regionalKey": "2019cadm",
+  "matchNumber": 12,
+  "teamKey": 3256,
+  "alliance": "Blue",
+  // Average Stats
+  "averageHatch": 0,
+  "averageCargo": 0,
+  "hatchCount": 0,
+  "cargoCount": 0
+}
+```
+
+### MatchData Object
 
 ### Final Object
 
